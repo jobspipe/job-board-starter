@@ -2,7 +2,7 @@
 
 A niche job board you can ship in an afternoon, powered by the [JobsPipe API](https://jobspipe.dev). Clone it, pick your niche, add your key, deploy.
 
-Built with Next.js (App Router), React 19, Tailwind CSS v4, and a small shadcn-style UI kit. It renders bundled sample jobs out of the box, so it runs with zero setup, then switches to live postings from 30+ sources the moment you add an API key.
+Built with Next.js (App Router), React 19, Tailwind CSS v4, and a small shadcn-style UI kit. It renders bundled sample jobs out of the box, so it runs with zero setup, then switches to live postings from 60+ sources the moment you add an API key.
 
 ## Quick start
 
@@ -25,7 +25,7 @@ Open [http://localhost:3000](http://localhost:3000). You'll see a working board 
    # JOBSPIPE_API_KEY=jp_live_...
    ```
 
-3. Restart `npm run dev`. The board now serves live jobs from Greenhouse, Lever, Ashby, Workday, LinkedIn and 30+ other sources through one normalized API.
+3. Restart `npm run dev`. The board now serves live jobs from Greenhouse, Lever, Ashby, Workday, LinkedIn and more (60+ sources in all) through one normalized API.
 
 The key is only ever read on the server (`lib/jobspipe.ts`), never shipped to the browser.
 

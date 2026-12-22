@@ -11,7 +11,7 @@ export function Hero({ filters }: { filters: Filters }) {
         <div className="relative z-10 mx-auto flex w-full max-w-3xl flex-col items-center justify-center gap-7 pt-24 md:pt-28">
           <p className="flex min-h-8 items-center gap-2 rounded-full border border-border bg-accent px-3 py-1.5 text-center text-xs sm:text-sm">
             <Sparkles className="size-3.5 text-secondary" />
-            30+ job sources, one normalized feed
+            60+ job sources, one normalized feed
           </p>
           <div className="flex flex-col items-center justify-center gap-4">
             <h1 className="text-balance text-center font-medium text-3xl text-primary tracking-tighter md:text-5xl lg:text-6xl">

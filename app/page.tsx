@@ -63,7 +63,7 @@ export default async function Home({
                     JobsPipe API key
                   </a>{" "}
                   in <code className="font-mono">.env</code> to load live
-                  postings from 30+ sources.
+                  postings from 60+ sources.
                 </p>
               </div>
             ) : null}
